@@ -1,0 +1,284 @@
+{
+ "yaml_sha1": "29d63a921b6a95c4f19fc7446275831e5bc13ef4",
+ "config": {
+  "paso": 0.0333333333333,
+  "sucesos": {
+   "cupo": 256
+  },
+  "dia": {
+   "duracion": 240.0,
+   "empieza": 9.0,
+   "fija": -1.0,
+   "recogerse": 20.2,
+   "salir": 6.6,
+   "sueno": 0.3
+  },
+  "claro": {
+   "lado": 36.0,
+   "rejilla": 193,
+   "celdas": 72,
+   "borde": 16.6,
+   "ondulacion": 0.45,
+   "pendiente": 0.033,
+   "roble": [
+    -6.5,
+    -4.5
+   ],
+   "alto_roble": 17.0,
+   "copa": 9.0,
+   "monticulo": 1.0,
+   "madriguera": [
+    -4.6,
+    -3.0
+   ],
+   "forma": [
+    0.19,
+    0.55,
+    0.37,
+    0.25
+   ],
+   "nido": [
+    14.6,
+    2.5
+   ],
+   "alto_nido": 10.4,
+   "alto_pino": 11.5,
+   "ruido": [
+    3.2,
+    1.6
+   ],
+   "radio_monticulo": 4.2,
+   "cuesta_arroyo": [
+    0.012,
+    14.0
+   ],
+   "seco": 0.8,
+   "margen_tierra": 0.9,
+   "tronco_libre": 1.7,
+   "pasos_linea": 24,
+   "centro_copa": 0.45,
+   "muestras_copa": 33,
+   "copa_minimo": 0.0001,
+   "copa_fuera": 1.001,
+   "copa_debajo": 0.001,
+   "arroyo": {
+    "desde": [
+     13.0,
+     -18.5
+    ],
+    "hasta": [
+     6.0,
+     18.5
+    ],
+    "curvas": 2.4,
+    "ondas": 7.4,
+    "cauce": 1.4,
+    "orilla": 2.6,
+    "hondo": 0.45,
+    "agua": 0.22,
+    "alto": [
+     0.55,
+     -0.6
+    ],
+    "saltos": [
+     0.3,
+     0.62
+    ],
+    "salto": 0.16,
+    "muestras": 160,
+    "serpenteo": 0.6,
+    "ancho_salto": 0.012
+   }
+  },
+  "hierba": {
+   "maximo": 1.0,
+   "inicial": 0.8,
+   "crecimiento": 0.003,
+   "rebrote": 0.0006,
+   "sombra": 0.45,
+   "ribera": 1.25,
+   "cada": 6,
+   "sombra_hasta": 1.25,
+   "ancho_ribera": 3.0,
+   "margen": 0.3,
+   "tronco": 1.2,
+   "boca": 0.7,
+   "manchas": 0.75,
+   "tope_minimo": 1e-06
+  },
+  "conejos": {
+   "inicial": 12,
+   "cupo": 30,
+   "vida": [
+    1500.0,
+    2400.0
+   ],
+   "adulto": 120.0,
+   "talla_cria": 0.55,
+   "metabolismo": 0.0042,
+   "metabolismo_huida": 0.02,
+   "metabolismo_dentro": 0.006,
+   "bocado": 0.1,
+   "alimento": 0.24,
+   "apurado": 0.12,
+   "hambre": 0.7,
+   "saciado": 0.93,
+   "energia_cria": 0.8,
+   "coste_cria": 0.3,
+   "espera_cria": [
+    150.0,
+    260.0
+   ],
+   "paseo": 0.9,
+   "huida": 5.6,
+   "radio": [
+    2.5,
+    11.5
+   ],
+   "radio_con_aguila": 8.0,
+   "pastar": [
+    4.0,
+    10.0
+   ],
+   "vigilar": [
+    2.0,
+    5.0
+   ],
+   "ganas_de_vigilar": 0.28,
+   "ganas_con_aguila": 0.55,
+   "vista_vigia": 17.0,
+   "vista": 7.0,
+   "alarma": 14.0,
+   "reaccion": [
+    0.15,
+    0.6
+   ],
+   "escondido": [
+    14.0,
+    30.0
+   ],
+   "dentro": [
+    8.0,
+    22.0
+   ],
+   "separacion": 0.5,
+   "recelo": 0.4,
+   "hambre_noche": 0.25,
+   "candidatos": 8,
+   "edad_inicial": 0.55,
+   "energia_inicial": [
+    0.5,
+    0.9
+   ],
+   "cerca": [
+    0.8,
+    3.5
+   ],
+   "camino": [
+    0.25,
+    0.5,
+    0.75
+   ],
+   "nota_azar": 0.15,
+   "velocidad_talla": [
+    0.75,
+    0.25
+   ],
+   "quieto": 0.0001,
+   "llegada": [
+    0.05,
+    0.35,
+    0.45
+   ],
+   "apurado_margen": 0.01,
+   "otra_vez": [
+    2.0,
+    6.0
+   ],
+   "sin_sitio": 3.0,
+   "sin_sitio_vigila": 1.5,
+   "reserva_cria": 0.3,
+   "distancia_minima": 0.001
+  },
+  "aguila": {
+   "altura": 14.0,
+   "radio": 7.0,
+   "velocidad": 6.5,
+   "centro": [
+    7.0,
+    8.0
+   ],
+   "espera": [
+    22.0,
+    48.0
+   ],
+   "picado": 19.0,
+   "freno": 6.0,
+   "frenar_a": 2.6,
+   "acierto": 0.65,
+   "acierto_huyendo": 0.38,
+   "lejos_de_casa": 3.0,
+   "encima": 2.6,
+   "fallo": 0.5,
+   "descanso": [
+    14.0,
+    26.0
+   ],
+   "primera": [
+    8.0,
+    14.0
+   ],
+   "subida": 0.5,
+   "holgura": 1.4,
+   "paciencia": 9.0,
+   "intentos": 2,
+   "carga": 5.8,
+   "posarse": 2.6,
+   "percha": [
+    0.7,
+    0.3
+   ],
+   "entrada": [
+    3.2,
+    2.0
+   ],
+   "ceba": 9.0,
+   "racion": 0.75,
+   "en_nido": [
+    30.0,
+    55.0
+   ],
+   "hambre_pollos": 0.002,
+   "vista_pollos": 9.0,
+   "sobre_el_conejo": 0.22,
+   "aceleracion": [
+    20.0,
+    30.0
+   ],
+   "alcance": 0.3,
+   "adelanto": 0.2,
+   "al_circulo": 1.15,
+   "en_circulo": 0.4,
+   "espera_hambre": [
+    1.25,
+    0.5
+   ],
+   "llegada": [
+    0.5,
+    0.05
+   ],
+   "paso_minimo": 1e-05,
+   "minimo": 0.001,
+   "sin_presa": 1.0,
+   "nota_azar": 3.0,
+   "pide": [
+    0.3,
+    0.25
+   ],
+   "hambre_inicial": [
+    0.3,
+    0.6
+   ]
+  }
+ }
+}

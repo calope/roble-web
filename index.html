@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>La isla del roble</title>
+  <link rel="stylesheet" href="estilo.css?v=751824fe1">
+</head>
+<body data-pantalla="carga">
+  <canvas id="lienzo"></canvas>
+  <div id="carga"><div><p id="carga-texto"></p><div class="barra carga"><i id="carga-barra"></i></div><p id="carga-pct"></p>
+    <button id="recargar" class="principal" type="button" hidden></button></div></div>
+  <nav id="vistas" class="vidrio"></nav>
+  <div id="aviso" class="vidrio" hidden></div>
+  <section id="cabecera" class="vidrio" hidden>
+    <button id="salir" class="redondo" type="button"></button>
+    <div><h2 id="mision"></h2><p id="texto"></p><p id="avance"></p></div>
+    <div class="barra avance"><i id="avance-barra"></i></div>
+    <div id="marcador"></div>
+  </section>
+  <div id="peligro"></div>
+  <div id="botones" hidden>
+    <button id="correr" type="button"></button>
+    <button id="accion" type="button"></button>
+  </div>
+  <section id="hoja" class="vidrio" hidden></section>
+  <script type="module" src="js/pagina.js?v=751824fe1"></script>
+</body>
+</html>

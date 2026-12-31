@@ -1,0 +1,4206 @@
+{
+ "yaml_sha1": "4c5cebb812efaa58e382e488b54effaca4306c4d",
+ "escena": {
+  "sitio": {
+   "arroyo_rejilla": 257,
+   "boca": {
+    "atras": 0.3,
+    "radio": 0.18,
+    "monton": 0.75,
+    "hondo": 0.36
+   },
+   "pisado_hasta": 1.5,
+   "pisado_desde": 0.9,
+   "potencia_borde": 4
+  },
+  "plantas": {
+   "hundir": 0.01,
+   "giro": 6.28,
+   "flores": {
+    "cuantas": 520,
+    "intentos": 60,
+    "margen": 0.6,
+    "pisado": 0.5,
+    "tope": 0.75,
+    "octavas": 2,
+    "umbral": 0.18,
+    "inclina": 0.3,
+    "escala": [
+     0.75,
+     0.6
+    ],
+    "ruido": [
+     97,
+     3
+    ],
+    "clases": [
+     {
+      "clave": "margarita",
+      "semilla": 5,
+      "densidad": 0.5
+     },
+     {
+      "clave": "amapola",
+      "semilla": 9,
+      "densidad": 0.33
+     },
+     {
+      "clave": "boton_de_oro",
+      "semilla": 14,
+      "densidad": 0.7
+     },
+     {
+      "clave": "morada",
+      "semilla": 21,
+      "densidad": 0.42
+     }
+    ]
+   },
+   "varas": {
+    "intentos": 80,
+    "margen": 0.5,
+    "pisado": 0.5,
+    "inclina": 0.25,
+    "ruido": 77,
+    "semilla": 300,
+    "clases": [
+     {
+      "clave": "espiga",
+      "cuantas": 1100,
+      "escala": [
+       0.7,
+       1.35
+      ],
+      "tope": 0.6,
+      "ruido": {
+       "escala": 0.45,
+       "dx": -6,
+       "dz": 4,
+       "octavas": 3,
+       "umbral": -0.05
+      }
+     },
+     {
+      "clave": "junco",
+      "cuantas": 520,
+      "escala": [
+       0.6,
+       1.25
+      ],
+      "arroyo": [
+       0.8,
+       1.75
+      ],
+      "azar": {
+       "base": 0.25,
+       "peso": 0.75,
+       "desde": -0.3,
+       "hasta": 0.3,
+       "ruido": {
+        "escala": 0.7,
+        "dx": 0,
+        "dz": 9,
+        "octavas": 2,
+        "umbral": 0
+       }
+      }
+     },
+     {
+      "clave": "morada_de_vara",
+      "cuantas": 360,
+      "escala": [
+       0.7,
+       1.2
+      ],
+      "tope": 0.8,
+      "ruido": {
+       "escala": 0.3,
+       "dx": 20,
+       "dz": -7,
+       "octavas": 2,
+       "umbral": 0.22
+      }
+     },
+     {
+      "clave": "diente_de_leon",
+      "cuantas": 180,
+      "escala": [
+       0.7,
+       1.3
+      ],
+      "tope": 0.5,
+      "ruido": {
+       "escala": 0.5,
+       "dx": -30,
+       "dz": 15,
+       "octavas": 2,
+       "umbral": 0.1
+      }
+     }
+    ]
+   }
+  },
+  "piedras": {
+   "semilla": 41,
+   "margen": 0.3,
+   "separa": 1.1,
+   "alza": 0.1,
+   "giro": 6.3,
+   "tipos": 3,
+   "semilla_malla": 7,
+   "orilla": {
+    "puntas": 2,
+    "por_nodo": 2,
+    "cuanto": 0.42,
+    "lejos": [
+     0.55,
+     0.75
+    ],
+    "avance": 0.3,
+    "grande": 0.18,
+    "radio_grande": [
+     0.3,
+     0.25
+    ],
+    "radio": [
+     0.08,
+     0.14
+    ]
+   },
+   "agua": {
+    "cuanto": 0.1,
+    "ancho": 0.8,
+    "radio": [
+     0.12,
+     0.12
+    ]
+   },
+   "sueltas": {
+    "cuantas": 16,
+    "intentos": 800,
+    "arroyo": 2.2,
+    "roble": 2.2,
+    "madriguera": 1.5,
+    "grandes": 3,
+    "radio_grande": [
+     0.35,
+     0.2
+    ],
+    "radio": [
+     0.06,
+     0.16
+    ]
+   }
+  },
+  "arboles": {
+   "menores": [
+    {
+     "sitio": [
+      -13.2,
+      -12.2
+     ],
+     "especie": "encina",
+     "alto": 5.6,
+     "semilla": 3
+    },
+    {
+     "sitio": [
+      3.2,
+      -14.2
+     ],
+     "especie": "roble",
+     "alto": 6.8,
+     "semilla": 5
+    },
+    {
+     "sitio": [
+      -14.6,
+      5.4
+     ],
+     "especie": "encina",
+     "alto": 4.6,
+     "semilla": 8
+    },
+    {
+     "sitio": [
+      13.6,
+      9.6
+     ],
+     "especie": "encina",
+     "alto": 5.0,
+     "semilla": 12
+    },
+    {
+     "sitio": [
+      14.2,
+      -7.0
+     ],
+     "especie": "roble",
+     "alto": 5.6,
+     "semilla": 15
+    }
+   ],
+   "margen": 0.8,
+   "hundir": 0.12,
+   "copa": {
+    "centro": 0.68,
+    "ancho": 0.6,
+    "alto": 0.36
+   },
+   "especies": [
+    "encina",
+    "roble",
+    "pino"
+   ],
+   "roble": {
+    "semilla": 7,
+    "hundir": 0.25,
+    "grumos": 130,
+    "vaiven": 0.07,
+    "hojas": {
+     "tam": [
+      0,
+      0.036
+     ],
+     "semilla": 4,
+     "doblez": 0.55
+    },
+    "engorda": {
+     "cuanto": 0.4,
+     "desde": 0.1275,
+     "hasta": 1.275
+    }
+   },
+   "pino": {
+    "semilla": 21,
+    "hundir": 0,
+    "forma": [
+     0.58,
+     0.3,
+     0.1,
+     0.7
+    ],
+    "grumos": 30,
+    "hojas": {
+     "tam": [
+      0.5,
+      0
+     ],
+     "semilla": 7,
+     "doblez": 0.5
+    },
+    "engorda": {
+     "cuanto": 0.7,
+     "desde": 0.02,
+     "hasta": 0.12
+    },
+    "endereza": true,
+    "despeja": {
+     "radio": 1.25,
+     "bajo": 0.5
+    }
+   },
+   "hojas_menores": {
+    "tam": [
+     0.46,
+     0
+    ],
+    "semilla": 7,
+    "doblez": 0
+   },
+   "modelo": {
+    "especies": {
+     "encina": {
+      "copa": {
+       "fuste": 0.3,
+       "ancho": 0.62,
+       "grueso": 0.32,
+       "base": 0.42
+      },
+      "grumos": 34,
+      "puntos": 70,
+      "vaiven": 0.09,
+      "sube": 0.12,
+      "ramillete": {
+       "semilla": 3,
+       "ruido": 40,
+       "hojas": 260,
+       "largo": [
+        0.088,
+        0.044
+       ],
+       "forma": "hoja",
+       "ancho": 0.36,
+       "lobulos": 9,
+       "lobulos_hondo": 0,
+       "tonos": [
+        [
+         52,
+         66,
+         36
+        ],
+        [
+         66,
+         80,
+         44
+        ],
+        [
+         44,
+         56,
+         32
+        ]
+       ]
+      },
+      "corteza": {
+       "ruido": 60,
+       "placas": [
+        10,
+        12
+       ],
+       "claro": [
+        96,
+        90,
+        82
+       ],
+       "oscuro": [
+        36,
+        32,
+        28
+       ]
+      }
+     },
+     "roble": {
+      "copa": {
+       "fuste": 0.35,
+       "ancho": 0.45,
+       "grueso": 0.38,
+       "base": 0.38
+      },
+      "grumos": 34,
+      "puntos": 70,
+      "vaiven": 0.09,
+      "sube": 0.12,
+      "ramillete": {
+       "semilla": 4,
+       "ruido": 41,
+       "hojas": 260,
+       "largo": [
+        0.128,
+        0.064
+       ],
+       "forma": "hoja",
+       "ancho": 0.42,
+       "lobulos": 9,
+       "lobulos_hondo": 0.25,
+       "tonos": [
+        [
+         78,
+         106,
+         44
+        ],
+        [
+         96,
+         120,
+         52
+        ],
+        [
+         66,
+         92,
+         38
+        ]
+       ]
+      },
+      "corteza": {
+       "ruido": 61,
+       "placas": [
+        6,
+        2.5
+       ],
+       "claro": [
+        104,
+        90,
+        72
+       ],
+       "oscuro": [
+        40,
+        32,
+        26
+       ]
+      }
+     },
+     "pino": {
+      "copa": {
+       "fuste": 0.62,
+       "ancho": 0.55,
+       "grueso": 0.14,
+       "base": 0.78
+      },
+      "grumos": 26,
+      "puntos": 50,
+      "vaiven": 0.05,
+      "sube": 0.05,
+      "ramillete": {
+       "semilla": 5,
+       "ruido": 42,
+       "hojas": 700,
+       "largo": [
+        0.18,
+        0.08
+       ],
+       "forma": "aguja",
+       "ancho": 0.025,
+       "lobulos": 9,
+       "lobulos_hondo": 0,
+       "tonos": [
+        [
+         58,
+         82,
+         44
+        ],
+        [
+         72,
+         96,
+         50
+        ],
+        [
+         48,
+         70,
+         38
+        ]
+       ]
+      },
+      "corteza": {
+       "ruido": 62,
+       "placas": [
+        5,
+        2
+       ],
+       "claro": [
+        150,
+        92,
+        62
+       ],
+       "oscuro": [
+        56,
+        40,
+        32
+       ]
+      }
+     }
+    },
+    "crecer": {
+     "centro": 0.45,
+     "bultos": {
+      "cuanto": 0.18,
+      "f": [
+       0.5,
+       0.5,
+       0.3
+      ],
+      "octavas": 2
+     },
+     "grumo_intentos": 30,
+     "grumo_alto": 0.9,
+     "grumo_radio": [
+      0.55,
+      0.45
+     ],
+     "grumo_ocupa": 0.22,
+     "paso": 0.035,
+     "ladeo": 0.15,
+     "fase": 50,
+     "vaiven_f": 3,
+     "vaiven_desfase": 7,
+     "influencia": 0.35,
+     "alcance": 1.6,
+     "vueltas": 220,
+     "repetido": 0.09,
+     "punta": 0.0025,
+     "tuberias": 2.4,
+     "pie_alto": 0.12,
+     "pie_ancho": 0.5,
+     "ramilletes_radio": 2.6,
+     "ramilletes_base": 0.95
+    },
+    "madera": {
+     "corte": 0.035,
+     "lados": [
+      24,
+      12,
+      6
+     ],
+     "lados_desde": [
+      0.45,
+      0.2
+     ],
+     "punta": 0.15,
+     "nace": 1.25,
+     "mete": 0.8,
+     "v_radios": 6,
+     "v_minimo": 0.05,
+     "v_por_radios": 0.4,
+     "v_por_alto": 0.6,
+     "u_metros": 0.25
+    },
+    "hojas": {
+     "luz_radio": 0.45,
+     "luz_sube": 0.6,
+     "luz_cono": 0.55,
+     "por_punta": 3,
+     "atras": 0.6,
+     "atras_dentro": 0.6,
+     "tam": [
+      0.8,
+      0.4
+     ],
+     "ultima": 0.65,
+     "giro_sube": 0.3,
+     "luz_azar": 0.12,
+     "umbrales": [
+      0.62,
+      0.36,
+      0.16
+     ],
+     "copa_sube": 0.35,
+     "margen": 0.004,
+     "doblez_azar": [
+      0.7,
+      0.6
+     ],
+     "bombeo": 1.6,
+     "caida": 0.3,
+     "normal_fuera": 0.35,
+     "normal_lado": 1.2,
+     "normal_punta": 0.6
+    },
+    "ramillete": {
+     "columnas": [
+      {
+       "luz": 1.12,
+       "tinte": [
+        1.06,
+        1.04,
+        0.86
+       ]
+      },
+      {
+       "luz": 0.82,
+       "tinte": [
+        1,
+        1,
+        0.97
+       ]
+      },
+      {
+       "luz": 0.6,
+       "tinte": [
+        0.97,
+        0.99,
+        1.0
+       ]
+      },
+      {
+       "luz": 0.42,
+       "tinte": [
+        0.94,
+        0.97,
+        1.0
+       ]
+      }
+     ],
+     "ramita_x": 0.5,
+     "ramita_onda": 0.04,
+     "ramita_ondas": 6,
+     "ramita_alto": 0.95,
+     "aparte": [
+      0.05,
+      0.32
+     ],
+     "cierra": 0.4,
+     "baila": 0.1,
+     "angulo": [
+      0.6,
+      2.5
+     ],
+     "angulo_azar": 0.9,
+     "angulo_baja": 0.3,
+     "mengua": 0.45,
+     "silueta_centro": [
+      0.5,
+      0.52
+     ],
+     "silueta_radio": 0.43,
+     "silueta_ondas": [
+      [
+       3,
+       0.05,
+       0
+      ],
+      [
+       7,
+       0.03,
+       2
+      ]
+     ],
+     "tono_azar": [
+      0.85,
+      0.3
+     ],
+     "nervio": [
+      0.8,
+      0.25
+     ],
+     "vetas": [
+      0.9,
+      0.1
+     ],
+     "vetas_f": 5,
+     "vetas_columna": 1000,
+     "rama_ancho": 0.012,
+     "rama_desde": 0.05,
+     "rama_color": [
+      70,
+      54,
+      40
+     ],
+     "rama_sombra": 0.7,
+     "relleno": 12
+    },
+    "corteza": {
+     "metros": 0.5,
+     "referencia": 512,
+     "tuerce": 0.05,
+     "tuerce_f": 8,
+     "grieta": 0.08,
+     "placa_azar": [
+      0.85,
+      0.3
+     ],
+     "ruido": [
+      0.9,
+      0.15
+     ],
+     "ruido_f": 0.05,
+     "relieve": 0.004,
+     "oclusion_radio": 4,
+     "oclusion_fuerza": 300,
+     "oclusion_minimo": 0.35
+    }
+   }
+  },
+  "suelo": {
+   "fondo": 3.4,
+   "canto": {
+    "recoge": 1.3,
+    "mete": 0.03
+   },
+   "hundir": {
+    "radio": 2.1,
+    "baja": 0.75
+   },
+   "semilla": 31,
+   "colores": {
+    "humus": [
+     74,
+     58,
+     40
+    ],
+    "tierra": [
+     120,
+     96,
+     66
+    ],
+    "prado": [
+     72,
+     88,
+     38
+    ],
+    "prado_claro": [
+     104,
+     112,
+     48
+    ],
+    "cantos": [
+     [
+      150,
+      142,
+      128
+     ],
+     [
+      118,
+      112,
+      104
+     ],
+     [
+      168,
+      150,
+      124
+     ],
+     [
+      96,
+      92,
+      88
+     ]
+    ],
+    "hojarasca": [
+     104,
+     72,
+     40
+    ],
+    "mojado": [
+     48,
+     40,
+     30
+    ]
+   },
+   "tierra": {
+    "ruido": {
+     "f": 0.9,
+     "octavas": 4
+    },
+    "rampa": [
+     -0.4,
+     0.5
+    ],
+    "grano": {
+     "f": 7,
+     "octavas": 3
+    },
+    "grano_base": 0.9,
+    "grano_mas": 0.2
+   },
+   "pradera": {
+    "tope_max": 1.2,
+    "manchas": {
+     "f": 0.35,
+     "mas": [
+      4,
+      0
+     ],
+     "octavas": 3
+    },
+    "rampa_manchas": [
+     -0.5,
+     0.6
+    ],
+    "brillo": {
+     "f": 3,
+     "octavas": 2
+    },
+    "brillo_base": 0.85,
+    "brillo_mas": 0.25,
+    "rampa_tope": [
+     0.05,
+     0.5
+    ],
+    "cubre": 0.88
+   },
+   "roble": {
+    "cerca": 0.25,
+    "lejos": 1.05,
+    "manchas": {
+     "f": 1.7,
+     "mas": [
+      0,
+      5
+     ],
+     "octavas": 3
+    },
+    "rampa_manchas": [
+     -0.6,
+     0.3
+    ],
+    "hojas": 9,
+    "tono_base": 0.7,
+    "tono_mas": 0.6,
+    "rampa_hoja": [
+     0.5,
+     0.2
+    ],
+    "humus": 0.8,
+    "cubre": 0.75
+   },
+   "madriguera": {
+    "grano": {
+     "f": 12,
+     "octavas": 2
+    },
+    "grano_mas": 0.15,
+    "rampa": [
+     0.5,
+     1.7
+    ],
+    "cubre": 0.9
+   },
+   "cauce": {
+    "hasta": 1.6,
+    "cantos": 5.5,
+    "tuerce": {
+     "f": 3,
+     "por": 0.3
+    },
+    "tono_base": 0.75,
+    "tono_mas": 0.5,
+    "junta": [
+     0.0,
+     0.14
+    ],
+    "sombra": {
+     "base": 0.7,
+     "mas": 0.3,
+     "rampa": [
+      0.5,
+      0.0
+     ]
+    },
+    "lecho": [
+     0.75,
+     1.15
+    ],
+    "orilla": {
+     "oscura": 0.62,
+     "fuera": [
+      0.9,
+      1.6
+     ],
+     "dentro": [
+      0.4,
+      0.8
+     ]
+    }
+   }
+  },
+  "arroyo": {
+   "ancho": 0.78,
+   "margen": 0.05,
+   "caida": {
+    "tramos": 10,
+    "direccion": 2,
+    "sale": [
+     0.25,
+     0.2
+    ],
+    "baja": 0.97,
+    "baja_mas": 0.03
+   },
+   "fuerza": {
+    "plano_min": 0.02,
+    "pendiente_desde": 0.04,
+    "pendiente_rango": 0.3,
+    "ventana": 0.9,
+    "realce": 1.5
+   },
+   "rizado": {
+    "semilla": 13,
+    "ondas": 24,
+    "frecuencias": 6,
+    "fase": 6.3,
+    "amplitud": 0.0006,
+    "texel": 0.3
+   }
+  },
+  "hierba": {
+   "largo_maximo": 0.42,
+   "trozos": 8,
+   "formas": {
+    "angulo": 2,
+    "curva": 24
+   },
+   "semilla": 1000,
+   "ruido": 57,
+   "comida_tope": 0.01,
+   "tramos": 3,
+   "hundir": 0.01,
+   "tope_minimo": 0.02,
+   "cuanta": 1.1,
+   "por_mata": [
+    4,
+    5
+   ],
+   "radio_mata": 0.07,
+   "alta": {
+    "ruido": [
+     -0.2,
+     0.5
+    ],
+    "escala": 0.45,
+    "dx": -6,
+    "dz": 4,
+    "octavas": 3,
+    "tope": [
+     0.4,
+     0.9
+    ]
+   },
+   "seca": {
+    "base": 0.3,
+    "peso": 0.5,
+    "escala": 0.8,
+    "dz": 3,
+    "octavas": 2,
+    "tope": 0.4,
+    "tope_desde": 0.8
+   },
+   "largo_corta": [
+    0.1,
+    0.08
+   ],
+   "largo_alta": [
+    0.22,
+    0.2
+   ],
+   "largo_tope": [
+    0.6,
+    0.4
+   ],
+   "largo_pisado": [
+    0.45,
+    0.55
+   ],
+   "ancho": [
+    0.011,
+    0.008
+   ],
+   "ancho_alta": 0.5,
+   "afina": 0.6,
+   "angulo": [
+    0.05,
+    0.4
+   ],
+   "curva": [
+    0.3,
+    1.0
+   ],
+   "curva_alta": 0.6,
+   "normal": 0.4,
+   "columna": {
+    "seca": 0.5,
+    "seca_u": [
+     0.7,
+     0.3
+    ],
+    "amarilla": [
+     0.25,
+     0.4
+    ],
+    "amarilla_u": [
+     0.45,
+     0.25
+    ],
+    "verde_u": 0.45
+   },
+   "textura": {
+    "ruido": 5,
+    "tamano": [
+     256,
+     64
+    ],
+    "tono": [
+     0.88,
+     0.24
+    ],
+    "verde_hasta": 0.45,
+    "amarilla_hasta": 0.7,
+    "verde_base": [
+     [
+      0.2039,
+      0.3608,
+      0.1333
+     ],
+     [
+      0.2745,
+      0.4235,
+      0.149
+     ]
+    ],
+    "verde_punta": [
+     [
+      0.4078,
+      0.5882,
+      0.2353
+     ],
+     [
+      0.5176,
+      0.6431,
+      0.2745
+     ]
+    ],
+    "amarilla_base": [
+     0.3294,
+     0.4078,
+     0.1725
+    ],
+    "amarilla_punta": [
+     [
+      0.5882,
+      0.6275,
+      0.3059
+     ],
+     [
+      0.7059,
+      0.6667,
+      0.3765
+     ]
+    ],
+    "seca_base": [
+     0.5098,
+     0.4549,
+     0.2745
+    ],
+    "seca_punta": [
+     [
+      0.7686,
+      0.698,
+      0.4706
+     ],
+     [
+      0.6667,
+      0.549,
+      0.3765
+     ]
+    ],
+    "sombra_base": [
+     0.45,
+     0.55,
+     0.45
+    ],
+    "curva": 0.8,
+    "brillo": 0.8
+   }
+  },
+  "hierba_cerca": {
+   "lado": 1.25,
+   "alcance": 3,
+   "semilla": 77,
+   "alto_camara": 2.6,
+   "distancia_camara": 5.5,
+   "delante": 2.6,
+   "margen": 0.3,
+   "cauce": 0.8,
+   "largo": [
+    0.13,
+    0.32
+   ],
+   "pisado": [
+    0.4,
+    0.6
+   ],
+   "humedo": [
+    1,
+    3
+   ],
+   "sombra": [
+    0.5,
+    1.0
+   ],
+   "treboles": {
+    "base": 0.8,
+    "peso": 2.5,
+    "ruido": [
+     0.5,
+     0.8
+    ],
+    "escala": 1.3,
+    "dx": 2,
+    "suma": 0.5,
+    "octavas": 2
+   },
+   "flores": 0.5,
+   "piedras": [
+    0.6,
+    5,
+    3
+   ],
+   "modelo": {
+    "largo_maximo": 0.42,
+    "largo": [
+     0.55,
+     0.6
+    ],
+    "ancho": [
+     0.0035,
+     0.006
+    ],
+    "ancho_largo": [
+     0.8,
+     1.2
+    ],
+    "angulo": [
+     0.04,
+     0.35
+    ],
+    "curva": [
+     0.2,
+     1.1
+    ],
+    "curva_largo": 0.5,
+    "giro": 1.2,
+    "cosas": 40,
+    "trebol": [
+     0.012,
+     0.01
+    ],
+    "trebol_alto": [
+     1.5,
+     1.5
+    ],
+    "flor": [
+     0.03,
+     0.05
+    ],
+    "flor_aparta": 0.01,
+    "flor_radio": [
+     0.006,
+     0.006
+    ],
+    "piedra": [
+     0.006,
+     0.016
+    ],
+    "piedra_forma": [
+     [
+      1,
+      0.6
+     ],
+     [
+      0.45,
+      0.3
+     ],
+     [
+      1,
+      0.4
+     ]
+    ],
+    "piedra_giro": 6.28,
+    "piedra_tiradas": 42,
+    "tramos": 4,
+    "afina": 0.7,
+    "normal": 0.5,
+    "hundir": 0.01,
+    "hojuela": [
+     [
+      0.15,
+      -0.35
+     ],
+     [
+      0.6,
+      -0.55
+     ],
+     [
+      1.0,
+      -0.3
+     ],
+     [
+      0.85,
+      0.0
+     ],
+     [
+      1.0,
+      0.3
+     ],
+     [
+      0.6,
+      0.55
+     ],
+     [
+      0.15,
+      0.35
+     ]
+    ],
+    "hojuela_sube": 0.25,
+    "hojuela_normal": 0.25,
+    "rabito": 0.0012,
+    "petalos": 5,
+    "petalo": [
+     0.2,
+     1
+    ],
+    "petalo_ancho": [
+     0.2,
+     0.3
+    ],
+    "petalo_sube": 0.15,
+    "tallo_arriba": 0.6,
+    "boton": 6,
+    "boton_forma": [
+     0.3,
+     0.12,
+     0.3
+    ],
+    "boton_normal": 0.5,
+    "piedra_veces": 1,
+    "piedra_abollada": 0.18,
+    "piedra_hundir": 0.25
+   }
+  },
+  "fuera_matas": {
+   "alcance": {
+    "fin": 600,
+    "aire": 30
+   },
+   "salida_arroyo": 6,
+   "semilla": 17,
+   "lado": 3,
+   "arroyo": 1.2,
+   "verde": {
+    "base": [
+     0.2275,
+     0.3294,
+     0.1333
+    ],
+    "base_tono": [
+     0.0627,
+     0.0549,
+     0.0235
+    ],
+    "punta": [
+     0.4392,
+     0.5333,
+     0.2275
+    ],
+    "punta_tono": [
+     0.0863,
+     0.0706,
+     0.0314
+    ]
+   },
+   "secas": {
+    "base": [
+     0.4706,
+     0.4392,
+     0.2588
+    ],
+    "punta": [
+     0.6902,
+     0.6275,
+     0.4
+    ]
+   },
+   "pie": 0.8,
+   "lejos": 0.15,
+   "modelo": {
+    "escala": 0.006,
+    "radio": [
+     5,
+     9
+    ],
+    "briznas": [
+     5,
+     5
+    ],
+    "alto": [
+     55,
+     75
+    ],
+    "secas": 0.2,
+    "margen": 3,
+    "hasta": 400,
+    "quedan": [
+     0.9,
+     520
+    ],
+    "lejos": [
+     40,
+     400
+    ],
+    "opaca": 0.92,
+    "aleja": 1.25,
+    "punta_opaca": 0.25,
+    "aparta": 1.6,
+    "alto_brizna": [
+     0.45,
+     0.6
+    ],
+    "inclina": [
+     0.08,
+     0.5
+    ],
+    "ancho": [
+     3.2,
+     2.2
+    ],
+    "hundir": 0.6,
+    "filas": [
+     0.0,
+     0.38,
+     0.74
+    ],
+    "ancho_filas": [
+     1.0,
+     0.9,
+     0.62
+    ],
+    "medio": 0.38,
+    "curva": 0.12,
+    "punta": 0.88,
+    "mece": [
+     60,
+     2
+    ]
+   }
+  },
+  "fuera_suelo": {
+   "alcance": {
+    "anillos": [
+     0,
+     0.25,
+     0.6,
+     1.1,
+     1.8,
+     2.8,
+     4,
+     5.6,
+     7.6,
+     10,
+     13,
+     17,
+     22,
+     28,
+     36,
+     46,
+     58,
+     74,
+     94,
+     118,
+     145,
+     175,
+     215,
+     265,
+     330,
+     410,
+     500,
+     600
+    ]
+   },
+   "contorno_lados": 360,
+   "ruido": 91,
+   "suelo": {
+    "alisa": 9,
+    "lomas": {
+     "largo": 9,
+     "fase": 0.7,
+     "alto": 0.35
+    },
+    "colinas": {
+     "largo": 110,
+     "fase": 1.9,
+     "alto": 4,
+     "desde": 25,
+     "hasta": 120
+    },
+    "arroyo": {
+     "ancho": [
+      0.5,
+      1.1,
+      0.02
+     ],
+     "se_pierde": [
+      15,
+      70
+     ],
+     "hondo": 0.8,
+     "hondo_hasta": [
+      20,
+      60
+     ],
+     "color": [
+      0.251,
+      0.2902,
+      0.2588
+     ],
+     "tinte": 0.7
+    }
+   },
+   "prado": {
+    "liso": [
+     0.4078,
+     0.4471,
+     0.2118
+    ],
+    "liso_desde": [
+     12,
+     50
+    ],
+    "base": [
+     0.3765,
+     0.4392,
+     0.1961
+    ],
+    "ruido": [
+     0.09,
+     0.025,
+     7,
+     -3
+    ],
+    "octavas": 3,
+    "seco": {
+     "color": [
+      0.5412,
+      0.5176,
+      0.2745
+     ],
+     "ruido": [
+      0.05,
+      0.45
+     ],
+     "peso": 0.7
+    },
+    "soto": {
+     "color": [
+      0.1804,
+      0.2431,
+      0.1333
+     ],
+     "ruido": [
+      0.1,
+      0.35
+     ],
+     "desde": [
+      6,
+      22
+     ]
+    },
+    "rastrojo": {
+     "color": [
+      0.5882,
+      0.5412,
+      0.298
+     ],
+     "ruido": [
+      0.25,
+      0.5
+     ],
+     "desde": [
+      30,
+      70
+     ],
+     "peso": 0.6
+    }
+   },
+   "arboleda": {
+    "semilla": 23,
+    "cuantas": 1400,
+    "radios": [
+     240,
+     560
+    ],
+    "alto": 8,
+    "ancho": 7,
+    "color": [
+     0.1725,
+     0.2431,
+     0.1255
+    ],
+    "tono": [
+     0.0706,
+     0.0627,
+     0.0235
+    ],
+    "lejos": [
+     0.0392,
+     0.0392,
+     0.0314
+    ]
+   }
+  },
+  "luz": {
+   "amanece": 6.5,
+   "anochece": 20,
+   "alto": 60,
+   "margen": 0.12,
+   "luna": {
+    "desfase": 6.8,
+    "alto": 7,
+    "brillo": [
+     -4,
+     4
+    ],
+    "bajo": -10
+   },
+   "nubes": 0.45,
+   "viento": [
+    0.012,
+    0.005
+   ],
+   "cielos": [
+    {
+     "altura": -14,
+     "cielo": {
+      "cenit": [
+       0.025,
+       0.04,
+       0.1
+      ],
+      "medio": [
+       0.045,
+       0.068,
+       0.14
+      ],
+      "horizonte": [
+       0.09,
+       0.12,
+       0.19
+      ],
+      "resplandor": [
+       0.03,
+       0.035,
+       0.045
+      ],
+      "ancho_resplandor": 0.3,
+      "color_nubes": [
+       0.05,
+       0.065,
+       0.1
+      ],
+      "nubes_al_sol": [
+       0.17,
+       0.18,
+       0.22
+      ],
+      "blandura": 0.7,
+      "tamano_nubes": 0.55,
+      "bruma": [
+       0.09,
+       0.115,
+       0.18
+      ],
+      "alto_bruma": 7,
+      "bajo": [
+       0.05,
+       0.065,
+       0.1
+      ],
+      "luna": 1,
+      "estrellas": 1.6
+     }
+    },
+    {
+     "altura": -7,
+     "cielo": {
+      "cenit": [
+       0.07,
+       0.1,
+       0.24
+      ],
+      "medio": [
+       0.22,
+       0.22,
+       0.38
+      ],
+      "horizonte": [
+       0.5,
+       0.36,
+       0.4
+      ],
+      "resplandor": [
+       0.36,
+       0.14,
+       0.06
+      ],
+      "ancho_resplandor": 0.62,
+      "color_nubes": [
+       0.2,
+       0.18,
+       0.26
+      ],
+      "nubes_al_sol": [
+       0.2,
+       0.18,
+       0.26
+      ],
+      "blandura": 0.7,
+      "tamano_nubes": 0.55,
+      "bruma": [
+       0.34,
+       0.3,
+       0.4
+      ],
+      "alto_bruma": 8,
+      "bajo": [
+       0.2,
+       0.18,
+       0.24
+      ],
+      "luna": 0,
+      "estrellas": 0.25
+     }
+    },
+    {
+     "altura": 2,
+     "cielo": {
+      "cenit": [
+       0.2,
+       0.26,
+       0.5
+      ],
+      "medio": [
+       0.55,
+       0.47,
+       0.6
+      ],
+      "horizonte": [
+       0.98,
+       0.58,
+       0.36
+      ],
+      "resplandor": [
+       0.6,
+       0.26,
+       0.08
+      ],
+      "ancho_resplandor": 0.6,
+      "color_nubes": [
+       0.56,
+       0.42,
+       0.5
+      ],
+      "nubes_al_sol": [
+       1.0,
+       0.56,
+       0.36
+      ],
+      "blandura": 0.7,
+      "tamano_nubes": 0.55,
+      "bruma": [
+       0.86,
+       0.6,
+       0.5
+      ],
+      "alto_bruma": 7,
+      "bajo": [
+       0.6,
+       0.44,
+       0.4
+      ],
+      "luna": 0,
+      "estrellas": 0
+     }
+    },
+    {
+     "altura": 22,
+     "cielo": {
+      "cenit": [
+       0.27,
+       0.38,
+       0.62
+      ],
+      "medio": [
+       0.62,
+       0.62,
+       0.72
+      ],
+      "horizonte": [
+       0.98,
+       0.74,
+       0.52
+      ],
+      "resplandor": [
+       0.55,
+       0.32,
+       0.12
+      ],
+      "ancho_resplandor": 0.55,
+      "color_nubes": [
+       0.8,
+       0.66,
+       0.68
+      ],
+      "nubes_al_sol": [
+       1.0,
+       0.74,
+       0.52
+      ],
+      "blandura": 0.7,
+      "tamano_nubes": 0.55,
+      "bruma": [
+       0.93,
+       0.76,
+       0.6
+      ],
+      "alto_bruma": 7,
+      "bajo": [
+       0.78,
+       0.62,
+       0.5
+      ],
+      "luna": 0,
+      "estrellas": 0
+     }
+    },
+    {
+     "altura": 32,
+     "cielo": {
+      "cenit": [
+       0.22,
+       0.38,
+       0.68
+      ],
+      "medio": [
+       0.52,
+       0.64,
+       0.82
+      ],
+      "horizonte": [
+       0.9,
+       0.83,
+       0.72
+      ],
+      "resplandor": [
+       0.42,
+       0.32,
+       0.16
+      ],
+      "ancho_resplandor": 0.42,
+      "color_nubes": [
+       0.8,
+       0.76,
+       0.78
+      ],
+      "nubes_al_sol": [
+       1.0,
+       0.92,
+       0.78
+      ],
+      "blandura": 0.65,
+      "tamano_nubes": 0.55,
+      "bruma": [
+       0.88,
+       0.84,
+       0.78
+      ],
+      "alto_bruma": 6,
+      "bajo": [
+       0.7,
+       0.66,
+       0.6
+      ],
+      "luna": 0,
+      "estrellas": 0
+     }
+    },
+    {
+     "altura": 45,
+     "cielo": {
+      "cenit": [
+       0.16,
+       0.34,
+       0.7
+      ],
+      "medio": [
+       0.4,
+       0.58,
+       0.84
+      ],
+      "horizonte": [
+       0.74,
+       0.83,
+       0.92
+      ],
+      "resplandor": [
+       0.3,
+       0.28,
+       0.22
+      ],
+      "ancho_resplandor": 0.32,
+      "color_nubes": [
+       0.74,
+       0.77,
+       0.84
+      ],
+      "nubes_al_sol": [
+       1.0,
+       0.99,
+       0.96
+      ],
+      "blandura": 0.6,
+      "tamano_nubes": 0.55,
+      "bruma": [
+       0.78,
+       0.85,
+       0.92
+      ],
+      "alto_bruma": 5,
+      "bajo": [
+       0.6,
+       0.66,
+       0.7
+      ],
+      "luna": 0,
+      "estrellas": 0
+     }
+    }
+   ],
+   "colores_sol": [
+    {
+     "altura": -2,
+     "color": [
+      1,
+      0.42,
+      0.18
+     ]
+    },
+    {
+     "altura": 3,
+     "color": [
+      1,
+      0.55,
+      0.3
+     ]
+    },
+    {
+     "altura": 10,
+     "color": [
+      1,
+      0.7,
+      0.44
+     ]
+    },
+    {
+     "altura": 25,
+     "color": [
+      1,
+      0.82,
+      0.62
+     ]
+    },
+    {
+     "altura": 45,
+     "color": [
+      1,
+      0.96,
+      0.9
+     ]
+    }
+   ],
+   "sol": {
+    "apaga": -3,
+    "sube": [
+     -3,
+     6
+    ],
+    "base": 0.55,
+    "plena": [
+     5,
+     45
+    ],
+    "minimo": 4
+   },
+   "luz_luna": {
+    "fuerza": 0.1,
+    "apaga": [
+     -10,
+     -3
+    ],
+    "sube": [
+     -2,
+     8
+    ],
+    "minimo": 6,
+    "color": [
+     0.52,
+     0.66,
+     1.0
+    ]
+   },
+   "exposicion": {
+    "pasos": 4.2,
+    "noche": [
+     -12,
+     -2
+    ]
+   },
+   "color": {
+    "bajo": [
+     6,
+     35
+    ],
+    "horizonte": [
+     0,
+     0.3
+    ],
+    "cenit": [
+     0.18,
+     0.85
+    ],
+    "resplandor": [
+     0,
+     0.5
+    ],
+    "punto": [
+     0.5,
+     0.6,
+     0.004
+    ],
+    "luna": [
+     0.16,
+     0.18,
+     0.24
+    ],
+    "luna_ancho": 0.02,
+    "disco": [
+     0.92,
+     0.92,
+     0.86
+    ],
+    "radio_luna": 0.023,
+    "borde_luna": 0.8,
+    "nubes_alto": 0.06,
+    "nubes_escala": 1.3,
+    "nubes_giro": [
+     0.866,
+     0.5
+    ],
+    "borde": [
+     0.08,
+     0.3,
+     0.3
+    ],
+    "nubes_horizonte": [
+     0.5,
+     6
+    ],
+    "grueso": 0.35,
+    "potencia": 3,
+    "tapa": 0.92,
+    "oscuro": 0.25,
+    "bruma_minima": 0.1
+   },
+   "ruido": {
+    "semilla": 7,
+    "periodo": 8,
+    "octavas": 5,
+    "paso": [
+     3.7,
+     -1.9
+    ]
+   },
+   "media": {
+    "altos": 8,
+    "azimuts": 16,
+    "luminancia": [
+     0.2126,
+     0.7152,
+     0.0722
+    ]
+   }
+  },
+  "cielo": {
+   "cada": 0.02
+  },
+  "conejo": {
+   "modelo": "conejo",
+   "ojos": {
+    "centro": [
+     0.183,
+     0.045,
+     0.163
+    ],
+    "radio": 0.0115,
+    "veces": 2
+   },
+   "alcance": 1.7,
+   "huesos": [
+    {
+     "nombre": "cadera",
+     "pivote": [
+      -0.1,
+      0,
+      0.12
+     ]
+    },
+    {
+     "nombre": "lomo",
+     "padre": "cadera",
+     "pivote": [
+      -0.02,
+      0,
+      0.12
+     ]
+    },
+    {
+     "nombre": "pecho",
+     "padre": "lomo",
+     "pivote": [
+      0.07,
+      0,
+      0.11
+     ]
+    },
+    {
+     "nombre": "cabeza",
+     "padre": "pecho",
+     "pivote": [
+      0.12,
+      0,
+      0.13
+     ]
+    },
+    {
+     "nombre": "oreja",
+     "padre": "cabeza",
+     "pivote": [
+      0.13,
+      0.03,
+      0.19
+     ],
+     "lados": true
+    },
+    {
+     "nombre": "brazo",
+     "padre": "pecho",
+     "pivote": [
+      0.085,
+      0.038,
+      0.085
+     ],
+     "lados": true
+    },
+    {
+     "nombre": "muslo",
+     "padre": "cadera",
+     "pivote": [
+      -0.07,
+      0.06,
+      0.1
+     ],
+     "lados": true
+    },
+    {
+     "nombre": "pie",
+     "padre": "muslo",
+     "pivote": [
+      -0.11,
+      0.063,
+      0.03
+     ],
+     "lados": true
+    },
+    {
+     "nombre": "cola",
+     "padre": "cadera",
+     "pivote": [
+      -0.17,
+      0,
+      0.13
+     ]
+    }
+   ],
+   "piezas": [
+    [
+     "lomo",
+     [
+      -0.02,
+      0,
+      0.115
+     ],
+     [
+      0.12,
+      0.08,
+      0.08
+     ],
+     [
+      0,
+      -8,
+      0
+     ]
+    ],
+    [
+     "cadera",
+     [
+      -0.1,
+      0,
+      0.12
+     ],
+     [
+      0.085,
+      0.09,
+      0.092
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "pecho",
+     [
+      0.07,
+      0,
+      0.1
+     ],
+     [
+      0.06,
+      0.058,
+      0.07
+     ],
+     [
+      0,
+      15,
+      0
+     ]
+    ],
+    [
+     "cabeza",
+     [
+      0.11,
+      0,
+      0.13
+     ],
+     [
+      0.04,
+      0.04,
+      0.045
+     ],
+     [
+      0,
+      -30,
+      0
+     ]
+    ],
+    [
+     "cabeza",
+     [
+      0.16,
+      0,
+      0.15
+     ],
+     [
+      0.07,
+      0.048,
+      0.054
+     ],
+     [
+      0,
+      15,
+      0
+     ]
+    ],
+    [
+     "cabeza",
+     [
+      0.215,
+      0,
+      0.138
+     ],
+     [
+      0.035,
+      0.032,
+      0.032
+     ],
+     [
+      0,
+      20,
+      0
+     ]
+    ],
+    [
+     "cola",
+     [
+      -0.185,
+      0,
+      0.13
+     ],
+     [
+      0.028,
+      0.03,
+      0.03
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "piezas_lados": [
+    [
+     "cabeza",
+     [
+      0.165,
+      0.03,
+      0.14
+     ],
+     [
+      0.032,
+      0.024,
+      0.03
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "oreja",
+     [
+      0.125,
+      0.03,
+      0.245
+     ],
+     [
+      0.026,
+      0.009,
+      0.075
+     ],
+     [
+      10,
+      -25,
+      0
+     ]
+    ],
+    [
+     "muslo",
+     [
+      -0.085,
+      0.06,
+      0.08
+     ],
+     [
+      0.065,
+      0.035,
+      0.058
+     ],
+     [
+      0,
+      20,
+      0
+     ]
+    ],
+    [
+     "pie",
+     [
+      -0.06,
+      0.063,
+      0.016
+     ],
+     [
+      0.065,
+      0.019,
+      0.016
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     "brazo",
+     [
+      0.085,
+      0.038,
+      0.045
+     ],
+     [
+      0.017,
+      0.017,
+      0.045
+     ],
+     [
+      0,
+      8,
+      0
+     ]
+    ],
+    [
+     "brazo",
+     [
+      0.1,
+      0.04,
+      0.012
+     ],
+     [
+      0.024,
+      0.015,
+      0.012
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "semilla": 3,
+   "compas": 1.7,
+   "pasa": {
+    "saltar": 0.08,
+    "otro": 0.3
+   },
+   "aliento": {
+    "cuanto": 0.018,
+    "hz": 1.6
+   },
+   "orejeo": {
+    "grados": 14,
+    "rapidez": 30,
+    "calma": 2.5,
+    "sacude": 0.35
+   },
+   "quieto": {
+    "nariz": 1.5,
+    "nariz_hz": 7,
+    "nariz_cada": 1.3,
+    "orejas": -8
+   },
+   "pastar": {
+    "alza": [
+     0.85,
+     1
+    ],
+    "alza_cada": 0.7,
+    "pecho": -12,
+    "cabeza": -38,
+    "mastica": 2.5,
+    "mastica_hz": 5,
+    "brazos": 12,
+    "orejas": -30
+   },
+   "alerta": {
+    "cadera": 30,
+    "desplazamiento": [
+     0.01,
+     0.005,
+     0
+    ],
+    "muslos": -30,
+    "lomo": 4,
+    "cabeza": -32,
+    "mira": 22,
+    "mira_cada": 0.9,
+    "brazos": -26,
+    "orejas": 10
+   },
+   "saltar": {
+    "despega": 0.12,
+    "aire": 0.5,
+    "posa": 0.8,
+    "alto": 0.055,
+    "cabeceo": 14,
+    "muslo": {
+     "agacha": [
+      10,
+      -55
+     ],
+     "aire": [
+      -45,
+      80
+     ],
+     "cae": [
+      35,
+      -25
+     ]
+    },
+    "brazo": {
+     "agacha": -30,
+     "aire": [
+      -30,
+      70
+     ],
+     "posa": 40,
+     "recoge": -30
+    },
+    "pie": -0.7,
+    "cabeza": -0.6,
+    "orejas": [
+     -15,
+     -15
+    ],
+    "cola": 15
+   },
+   "brinco": [
+    0.3,
+    0.85
+   ],
+   "alto_corriendo": 2.2,
+   "gira": [
+    7,
+    14
+   ],
+   "flojo": {
+    "vaiven": 5.2,
+    "cadera": 24,
+    "lomo": -22,
+    "pecho": -26,
+    "cabeza": [
+     -42,
+     5
+    ],
+    "muslo": [
+     48,
+     7
+    ],
+    "pie": [
+     -58,
+     -6
+    ],
+    "brazo": [
+     30,
+     -8
+    ],
+    "orejas": [
+     -74,
+     -66,
+     12
+    ],
+    "cola": -20
+   }
+  },
+  "aguila": {
+   "huesos": [
+    {
+     "nombre": "cuerpo",
+     "pivote": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "nombre": "cuello",
+     "padre": "cuerpo",
+     "pivote": [
+      0.15,
+      0.03,
+      0
+     ]
+    },
+    {
+     "nombre": "cabeza",
+     "padre": "cuello",
+     "pivote": [
+      0.23,
+      0.06,
+      0
+     ]
+    },
+    {
+     "nombre": "hombro_d",
+     "padre": "cuerpo",
+     "pivote": [
+      0.06,
+      0.04,
+      0.07
+     ]
+    },
+    {
+     "nombre": "codo_d",
+     "padre": "hombro_d",
+     "pivote": [
+      0.06,
+      0.04,
+      0.28
+     ]
+    },
+    {
+     "nombre": "mano_d",
+     "padre": "codo_d",
+     "pivote": [
+      0.04,
+      0.04,
+      0.52
+     ]
+    },
+    {
+     "nombre": "hombro_i",
+     "padre": "cuerpo",
+     "pivote": [
+      0.06,
+      0.04,
+      -0.07
+     ]
+    },
+    {
+     "nombre": "codo_i",
+     "padre": "hombro_i",
+     "pivote": [
+      0.06,
+      0.04,
+      -0.28
+     ]
+    },
+    {
+     "nombre": "mano_i",
+     "padre": "codo_i",
+     "pivote": [
+      0.04,
+      0.04,
+      -0.52
+     ]
+    },
+    {
+     "nombre": "cola",
+     "padre": "cuerpo",
+     "pivote": [
+      -0.22,
+      0,
+      0
+     ]
+    },
+    {
+     "nombre": "pata_d",
+     "padre": "cuerpo",
+     "pivote": [
+      -0.02,
+      -0.06,
+      0.045
+     ]
+    },
+    {
+     "nombre": "pata_i",
+     "padre": "cuerpo",
+     "pivote": [
+      -0.02,
+      -0.06,
+      -0.045
+     ]
+    }
+   ],
+   "tonos": [
+    "oscuro",
+    "nuca",
+    "blanco",
+    "amarillo",
+    "pico",
+    "calzon",
+    "garra"
+   ],
+   "piezas": [
+    {
+     "hueso": "cuerpo",
+     "centro": [
+      0.06,
+      -0.01,
+      0
+     ],
+     "semiejes": [
+      0.13,
+      0.095,
+      0.09
+     ],
+     "tono": "oscuro"
+    },
+    {
+     "hueso": "cuerpo",
+     "centro": [
+      -0.08,
+      -0.02,
+      0
+     ],
+     "semiejes": [
+      0.14,
+      0.08,
+      0.075
+     ],
+     "tono": "oscuro"
+    },
+    {
+     "hueso": "cuerpo",
+     "centro": [
+      -0.19,
+      0,
+      0
+     ],
+     "semiejes": [
+      0.08,
+      0.035,
+      0.05
+     ],
+     "tono": "oscuro"
+    },
+    {
+     "hueso": "cuello",
+     "centro": [
+      0.17,
+      0.03,
+      0
+     ],
+     "semiejes": [
+      0.08,
+      0.058,
+      0.052
+     ],
+     "tono": "oscuro",
+     "giro": 18
+    },
+    {
+     "hueso": "cabeza",
+     "centro": [
+      0.24,
+      0.058,
+      0
+     ],
+     "semiejes": [
+      0.052,
+      0.042,
+      0.04
+     ],
+     "tono": "oscuro"
+    },
+    {
+     "hueso": "cabeza",
+     "centro": [
+      0.268,
+      0.05,
+      0
+     ],
+     "semiejes": [
+      0.03,
+      0.028,
+      0.031
+     ],
+     "tono": "oscuro"
+    }
+   ],
+   "piezas_lados": [
+    {
+     "hueso": "cabeza",
+     "centro": [
+      0.262,
+      0.074,
+      0.024
+     ],
+     "semiejes": [
+      0.03,
+      0.01,
+      0.015
+     ],
+     "tono": "oscuro"
+    },
+    {
+     "hueso": "hombro",
+     "centro": [
+      0.065,
+      0.035,
+      0.17
+     ],
+     "semiejes": [
+      0.06,
+      0.02,
+      0.11
+     ],
+     "tono": "oscuro"
+    },
+    {
+     "hueso": "codo",
+     "centro": [
+      0.055,
+      0.035,
+      0.4
+     ],
+     "semiejes": [
+      0.045,
+      0.015,
+      0.13
+     ],
+     "tono": "oscuro"
+    },
+    {
+     "hueso": "mano",
+     "centro": [
+      0.045,
+      0.035,
+      0.58
+     ],
+     "semiejes": [
+      0.03,
+      0.011,
+      0.07
+     ],
+     "tono": "oscuro"
+    }
+   ],
+   "pata": {
+    "cadera": -0.1,
+    "alarga_calzon": -0.12,
+    "piezas": [
+     {
+      "hueso": "pata",
+      "centro": [
+       -0.025,
+       -0.085,
+       0.045
+      ],
+      "semiejes": [
+       0.055,
+       0.055,
+       0.035
+      ],
+      "tono": "calzon"
+     },
+     {
+      "hueso": "pata",
+      "centro": [
+       -0.02,
+       -0.15,
+       0.045
+      ],
+      "semiejes": [
+       0.02,
+       0.045,
+       0.02
+      ],
+      "tono": "calzon"
+     },
+     {
+      "hueso": "pata",
+      "centro": [
+       -0.015,
+       -0.19,
+       0.045
+      ],
+      "semiejes": [
+       0.014,
+       0.02,
+       0.014
+      ],
+      "tono": "amarillo"
+     }
+    ],
+    "dedos": [
+     -30,
+     0,
+     30,
+     180
+    ],
+    "largos": [
+     0.035,
+     0.035,
+     0.035,
+     0.028
+    ],
+    "base": [
+     -0.015,
+     -0.205,
+     0.045
+    ],
+    "baja": -0.25,
+    "junto": 0.6,
+    "grosor": [
+     0.007,
+     0.007
+    ],
+    "tono_dedo": "amarillo",
+    "garra_alarga": 1.2,
+    "garra_baja": -0.006,
+    "garra_semiejes": [
+     0.009,
+     0.005,
+     0.004
+    ],
+    "garra_cae": -0.6,
+    "tono_garra": "garra"
+   },
+   "metabolas": {
+    "celda": 0.0032,
+    "umbral": 0.3,
+    "ruido": 3,
+    "alcance_pesos": 1.7
+   },
+   "claro": {
+    "base": 0.05,
+    "nuca_y": [
+     0.05,
+     0.075
+    ],
+    "nuca_pendiente": 0.25,
+    "nuca_x": 0.24,
+    "nuca_delante": [
+     0.28,
+     0.25
+    ],
+    "nuca_detras": [
+     0.13,
+     0.19
+    ],
+    "motas": 0.05,
+    "motas_f": [
+     80,
+     80,
+     50
+    ],
+    "acota": [
+     0.02,
+     0.98
+    ],
+    "otros_base": 0.5,
+    "otros_motas": 0.4,
+    "otros_f": [
+     60,
+     60,
+     40
+    ]
+   },
+   "pico": {
+    "pasos": 16,
+    "lados": 12,
+    "espina_x": [
+     0.275,
+     0.068,
+     -0.02,
+     4
+    ],
+    "espina_y": [
+     0.058,
+     0.008,
+     -0.048,
+     3
+    ],
+    "paso": 0.02,
+    "ancho": [
+     0.019,
+     0.75,
+     0.0015
+    ],
+    "alto": [
+     0.026,
+     0.85,
+     0.002
+    ],
+    "debajo": 0.55,
+    "cera": 0.4,
+    "fila": 0.5
+   },
+   "tipos_pluma": [
+    "primaria",
+    "secundaria",
+    "cobertora",
+    "escapular",
+    "cola",
+    "bajoala"
+   ],
+   "pluma": {
+    "tramos": 8,
+    "base": 0.45,
+    "crece": [
+     0,
+     0.25
+    ],
+    "punta": 8,
+    "dedo": [
+     0.45,
+     0.5,
+     0.7
+    ],
+    "raquis": 0.0015,
+    "ancho_uv": 0.45
+   },
+   "primarias": {
+    "n": 10,
+    "x": [
+     0.035,
+     -0.003
+    ],
+    "y": 0.03,
+    "z": [
+     0.635,
+     -0.013
+    ],
+    "angulo": [
+     6,
+     7.8
+    ],
+    "largos": [
+     0.4,
+     0.45,
+     0.47,
+     0.47,
+     0.46,
+     0.44,
+     0.42,
+     0.4,
+     0.38,
+     0.36
+    ],
+    "ancho": 0.058,
+    "dedos": 6,
+    "curva": 0.05
+   },
+   "secundarias": {
+    "n": 16,
+    "x": 0.015,
+    "y": 0.03,
+    "z": [
+     0.51,
+     -0.41
+    ],
+    "angulo": [
+     84,
+     8
+    ],
+    "largo": [
+     0.32,
+     -0.05
+    ],
+    "ancho": 0.075,
+    "curva": 0.04,
+    "mano_desde": 0.47,
+    "pesos_mano": [
+     0.5,
+     0.5
+    ],
+    "hombro_hasta": 0.29,
+    "pesos_hombro": [
+     0.6,
+     0.4
+    ],
+    "filas": [
+     [
+      0.03,
+      0.007,
+      0.16
+     ],
+     [
+      0.055,
+      0.011,
+      0.09
+     ]
+    ],
+    "filas_angulo": [
+     80,
+     8
+    ],
+    "filas_ancho": [
+     0.06,
+     -0.01
+    ],
+    "debajo_ancho": 0.06,
+    "filas_curva": 0.03
+   },
+   "cobertoras_mano": {
+    "n": 5,
+    "x": 0.045,
+    "y": 0.03,
+    "dy": 0.008,
+    "z": [
+     0.62,
+     -0.025
+    ],
+    "angulo": [
+     30,
+     12
+    ],
+    "largo": 0.13,
+    "ancho": 0.05,
+    "curva": 0.03
+   },
+   "escapulares": {
+    "n": 5,
+    "x": [
+     0.08,
+     -0.02
+    ],
+    "y": 0.06,
+    "z": [
+     0.05,
+     0.012
+    ],
+    "angulo": [
+     96,
+     3
+    ],
+    "largo": 0.15,
+    "ancho": 0.05,
+    "curva": 0.02
+   },
+   "cola": {
+    "n": 12,
+    "abre": 22,
+    "x": -0.21,
+    "y": -0.002,
+    "y_abre": 0.002,
+    "z": 0.035,
+    "largo": 0.3,
+    "ancho": 0.068,
+    "curva": 0
+   },
+   "ojos": {
+    "centro": [
+     0.262,
+     0.063,
+     0.031
+    ],
+    "radio": 0.0145,
+    "mira": [
+     0.5,
+     0.05,
+     0.87
+    ],
+    "pupila": [
+     0.0105,
+     0.0062
+    ],
+    "icosfera": 2
+   },
+   "especie": {
+    "escala": 1,
+    "ala": 1,
+    "cuerda": 1,
+    "patas": 1,
+    "hombro": 0.07,
+    "borde": 0.04,
+    "cuerda_desde": [
+     0.07,
+     0.14
+    ],
+    "semiejes_ala": 0.1
+   },
+   "imagenes": {
+    "colores": {
+     "oscuro": [
+      48,
+      34,
+      24
+     ],
+     "nuca": [
+      200,
+      166,
+      108
+     ],
+     "blanco": [
+      226,
+      222,
+      212
+     ],
+     "amarillo": [
+      214,
+      168,
+      52
+     ],
+     "pico": [
+      44,
+      44,
+      50
+     ],
+     "calzon": [
+      64,
+      46,
+      32
+     ],
+     "garra": [
+      16,
+      14,
+      14
+     ]
+    },
+    "ojo": [
+     214,
+     170,
+     64
+    ],
+    "paleta_ancho": 16,
+    "paleta_alto": 64,
+    "dorado": [
+     0.1,
+     0.9
+    ],
+    "luz": [
+     0.85,
+     0.3
+    ],
+    "ancho": 96,
+    "alto": 512,
+    "ruido": 9,
+    "metros": 0.3,
+    "primaria": [
+     [
+      30,
+      24,
+      20
+     ],
+     [
+      18,
+      15,
+      13
+     ]
+    ],
+    "secundaria": [
+     [
+      52,
+      40,
+      30
+     ],
+     [
+      34,
+      27,
+      21
+     ]
+    ],
+    "secundaria_vetas": [
+     0.92,
+     0.08,
+     28
+    ],
+    "cobertora": [
+     [
+      56,
+      42,
+      30
+     ],
+     [
+      84,
+      64,
+      44
+     ]
+    ],
+    "cobertora_borde": [
+     0.6,
+     1
+    ],
+    "cobertora_punta": [
+     0.85,
+     1
+    ],
+    "cobertora_pesos": [
+     0.6,
+     0.4
+    ],
+    "escapular": [
+     [
+      150,
+      146,
+      140
+     ],
+     [
+      232,
+      228,
+      220
+     ]
+    ],
+    "escapular_base": [
+     0.15,
+     0.45
+    ],
+    "cola": [
+     [
+      110,
+      104,
+      96
+     ],
+     [
+      40,
+      34,
+      30
+     ]
+    ],
+    "cola_barras": [
+     0.3,
+     0.6,
+     40
+    ],
+    "cola_barras_hasta": [
+     0.7,
+     0.75
+    ],
+    "cola_barras_cuanto": 0.35,
+    "cola_franja": [
+     0.72,
+     0.78
+    ],
+    "raquis_ancho": [
+     0.02,
+     0.06
+    ],
+    "raquis_luz": [
+     1.5,
+     0.02
+    ],
+    "raquis_mezcla": 0.7,
+    "barbas": [
+     140,
+     9,
+     0.6,
+     20,
+     3
+    ],
+    "luz_pluma": [
+     0.85,
+     0.15,
+     0.06
+    ],
+    "luz_ruido_f": [
+     0.05,
+     6
+    ],
+    "relieve": [
+     0.0002,
+     0.0004,
+     0.0002
+    ],
+    "relieve_raquis": [
+     0.02,
+     0.07
+    ],
+    "rugosidad": 0.62,
+    "rugosidad_escapular": 0.8,
+    "oclusion_radio": 3,
+    "oclusion_fuerza": 300,
+    "oclusion_minimo": 0.35
+   },
+   "poses": {
+    "planear": {
+     "hombro": -7,
+     "mano": -4,
+     "ondea": [
+      1.5,
+      1.7
+     ],
+     "cola_abre": [
+      0.75,
+      0.1,
+      0.7
+     ],
+     "cola_mece": [
+      3,
+      0.9
+     ],
+     "cola_alabeo": 0.2,
+     "patas": -82,
+     "cabeza": -18,
+     "mira": [
+      14,
+      0.5
+     ],
+     "acodada": [
+      -8,
+      16,
+      -32,
+      16
+     ]
+    },
+    "picado": {
+     "hombro": [
+      -30,
+      -8
+     ],
+     "codo": -35,
+     "mano": -45,
+     "cola": 0.45,
+     "patas": -85,
+     "cabeza": -10
+    },
+    "frenar": {
+     "hombro": [
+      18,
+      -32
+     ],
+     "mano": -10,
+     "cola": [
+      1.15,
+      -25
+     ],
+     "patas": 55,
+     "cuello": -15,
+     "cabeza": -30
+    },
+    "aletear": {
+     "hombro": [
+      8,
+      38
+     ],
+     "mano": [
+      18,
+      0.7
+     ],
+     "codo_sube": 30,
+     "mano_sube": 40,
+     "hombro_adelanta": 6,
+     "cola": 0.9,
+     "cabeza": 4
+    },
+    "plegar": {
+     "escala_hombro": [
+      0.34,
+      1,
+      0.42
+     ],
+     "escala_mano": [
+      0.36,
+      1,
+      0.4
+     ],
+     "mano": 12,
+     "atras": [
+      -84,
+      30
+     ],
+     "separa": [
+      -6,
+      -25
+     ],
+     "canto": [
+      86,
+      -20
+     ],
+     "plano": -20
+    },
+    "posada": {
+     "cuerpo": 40,
+     "cola": [
+      0.5,
+      15
+     ],
+     "patas": -38,
+     "cuello": -22,
+     "cabeza": -16,
+     "mira": [
+      0.4,
+      55,
+      2.3,
+      0.15
+     ]
+    },
+    "comer": {
+     "cuerpo": 5,
+     "abre": 0.2,
+     "cola": [
+      0.6,
+      -8
+     ],
+     "patas": -5,
+     "tiron": 2.2,
+     "ratos": [
+      0.37,
+      0.2,
+      0.6
+     ],
+     "cuello": [
+      -42,
+      20
+     ],
+     "cabeza": [
+      -35,
+      15
+     ],
+     "mira": [
+      10,
+      0.7
+     ]
+    },
+    "encima": {
+     "hombro": [
+      -20,
+      25
+     ],
+     "codo": -40,
+     "mano": -70,
+     "cola": [
+      0.9,
+      12
+     ],
+     "cuello": -25,
+     "cabeza": [
+      -20,
+      15,
+      0.8
+     ],
+     "mira": [
+      25,
+      0.6
+     ]
+    }
+   }
+  },
+  "aguila_ligera": {
+   "celda": 0.009
+  },
+  "sombra_contacto": {
+   "lado": 64,
+   "fuerza": 0.55,
+   "potencia": 1.6
+  },
+  "modelo": {
+   "juego": "roble",
+   "clases": [
+    {
+     "clave": "conejo",
+     "estados": [
+      "dentro",
+      "pastar",
+      "vigilar",
+      "ir",
+      "huir",
+      "preso",
+      "volver"
+     ]
+    },
+    {
+     "clave": "aguila",
+     "estados": [
+      "posada",
+      "planear",
+      "picado",
+      "frenar",
+      "encima",
+      "remontar",
+      "llevar",
+      "volver",
+      "cebar",
+      "salir"
+     ]
+    }
+   ],
+   "bandos": [
+    {
+     "clave": "colonia",
+     "nombre": "La colonia"
+    },
+    {
+     "clave": "aguila",
+     "nombre": "El águila"
+    }
+   ],
+   "suelos": [
+    {
+     "clave": "pradera"
+    },
+    {
+     "clave": "agua"
+    },
+    {
+     "clave": "fuera"
+    }
+   ],
+   "tablas": {
+    "cuerpos": [
+     "id",
+     "clase",
+     "bando",
+     "x",
+     "y",
+     "z",
+     "rumbo",
+     "estado",
+     "talla",
+     "juega"
+    ],
+    "entidades": [
+     "id",
+     "clase",
+     "bando",
+     "x",
+     "y",
+     "z",
+     "rumbo",
+     "estado",
+     "cabeceo",
+     "alabeo",
+     "aleteo",
+     "presa",
+     "lleva",
+     "llegando",
+     "rumbo_posada"
+    ],
+    "plantas": [
+     "x",
+     "y",
+     "z",
+     "clase",
+     "giro",
+     "inclina",
+     "escala"
+    ],
+    "piedras": [
+     "x",
+     "y",
+     "z",
+     "radio",
+     "giro",
+     "tipo",
+     "semilla"
+    ],
+    "arboles": [
+     "x",
+     "y",
+     "z",
+     "especie",
+     "alto",
+     "semilla",
+     "giro",
+     "forma_fuste",
+     "forma_ancho",
+     "forma_grueso",
+     "forma_base"
+    ],
+    "copas": [
+     "x",
+     "y",
+     "z",
+     "ancho",
+     "fondo",
+     "alto"
+    ],
+    "arroyo": [
+     "x",
+     "y",
+     "z"
+    ],
+    "madrigueras": [
+     "x",
+     "y",
+     "z",
+     "rumbo",
+     "radio",
+     "monton",
+     "hondo"
+    ],
+    "nidos": [
+     "x",
+     "y",
+     "z",
+     "percha_x",
+     "percha_y",
+     "percha_z",
+     "rumbo_percha"
+    ],
+    "pollos": [
+     "id",
+     "hambre",
+     "pide"
+    ]
+   },
+   "rejillas": {
+    "hierba": {
+     "nx": 72,
+     "ny": 72,
+     "celda": 0.5,
+     "origen": [
+      -18,
+      -18
+     ],
+     "cada": 30
+    }
+   },
+   "camara": {
+    "modo": "encuadrar",
+    "centro": [
+     0,
+     0
+    ],
+    "radio": 18,
+    "rumbo": 0
+   },
+   "textos": {
+    "titulo": "La isla del roble",
+    "subtitulo": "Conejos y un águila en un claro"
+   }
+  },
+  "pose_aguila": {
+   "aleteo": 2.4,
+   "aleteo_lleva": 3.0,
+   "vuela": 0.3,
+   "inclina": 22,
+   "inclina_hasta": 32,
+   "alabeo": 2.5,
+   "endereza": 6,
+   "gira": 8,
+   "gira_nido": 5,
+   "rapidez_cabeceo": 0.5,
+   "cabeceo": [
+    -62,
+    40
+   ],
+   "frenar": 28,
+   "encima": [
+    12,
+    20
+   ],
+   "llegando": 24,
+   "cabecea": 4,
+   "cabecea_frenar": 7,
+   "hundir_conejo": 0.006,
+   "escala": 1.2,
+   "patas": [
+    -82,
+    -32
+   ],
+   "mezcla": 0.3,
+   "lento": {
+    "frenar": 0.2,
+    "nido": 0.6,
+    "otra": 0.4
+   },
+   "garras": [
+    -0.03,
+    -0.27,
+    0
+   ],
+   "balanceo": [
+    7,
+    0.3
+   ],
+   "sombra": {
+    "hasta": 1.6,
+    "alza": 0.015,
+    "escala": [
+     0.9,
+     0.6,
+     0.7,
+     0.5
+    ]
+   },
+   "presa": {
+    "en_el_suelo": {
+     "tumbado": 1.25,
+     "alza": 0.07
+    },
+    "colgando": {
+     "cabeza_abajo": -0.3,
+     "agarre": [
+      -0.03,
+      0.185,
+      0
+     ]
+    },
+    "en_el_nido": {
+     "queda": 0.5,
+     "tumbado": 1.35,
+     "bajo": -0.12,
+     "alza": 0.06,
+     "giro": 1.3
+    }
+   }
+  },
+  "camaras": {
+   "campo": {
+    "cerca": 30,
+    "lejos": 44,
+    "desde": 36,
+    "hasta": 52
+   },
+   "limites": {
+    "distancia": [
+     1.2,
+     110
+    ],
+    "elevacion": [
+     5,
+     86
+    ],
+    "caja": [
+     -17,
+     17
+    ],
+    "alto": [
+     -1,
+     17
+    ]
+   },
+   "vistas": {
+    "roble": {
+     "respecto": "roble",
+     "mira": [
+      1,
+      6.5,
+      1
+     ],
+     "azimut": 28,
+     "elevacion": 9,
+     "distancia": 34
+    },
+    "pradera": {
+     "respecto": "madriguera",
+     "mira": [
+      4,
+      0.6,
+      5
+     ],
+     "azimut": 118,
+     "elevacion": 13,
+     "distancia": 15
+    },
+    "madriguera": {
+     "respecto": "madriguera",
+     "mira": [
+      0.6,
+      0.9,
+      0.8
+     ],
+     "azimut": 135,
+     "elevacion": 14,
+     "distancia": 6.5
+    },
+    "arroyo": {
+     "mira": [
+      8.6,
+      0.2,
+      5.0
+     ],
+     "azimut": 205,
+     "elevacion": 17,
+     "distancia": 9
+    },
+    "nido": {
+     "respecto": "nido",
+     "mira": [
+      0,
+      0.25,
+      0
+     ],
+     "hacia_la_percha": true,
+     "elevacion": 15,
+     "distancia": 7
+    },
+    "cielo": {
+     "respecto": "roble",
+     "mira": [
+      0,
+      9,
+      0
+     ],
+     "azimut": 95,
+     "elevacion": -5,
+     "distancia": 38,
+     "elevacion_minima": -10
+    },
+    "cenital": {
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "azimut": 0,
+     "elevacion": 86,
+     "distancia": 72
+    }
+   },
+   "general": {
+    "centro": [
+     -1.5,
+     4.4,
+     -0.5
+    ],
+    "sobre": 20,
+    "inclina": 14.5,
+    "lejos": 57,
+    "lejos_de_lado": 150,
+    "azimut": 142,
+    "elevacion_minima": 3,
+    "distancia_maxima": 130,
+    "distancia_maxima_de_lado": 230,
+    "alto_de_mas": 6
+   },
+   "copas": {
+    "pasos": 20,
+    "hasta": 0.8,
+    "holgura_ojo": 1.2,
+    "holgura": 0.3,
+    "propia": 1.5,
+    "giros": [
+     20,
+     -20,
+     40,
+     -40,
+     65,
+     -65,
+     90,
+     -90,
+     125,
+     -125,
+     180
+    ],
+    "elevacion_alta": 55,
+    "subir": 4,
+    "subir_hasta": 80,
+    "intentos": 12
+   },
+   "suelo": {
+    "holgura": 0.25,
+    "subir": 2,
+    "intentos": 30
+   },
+   "copa_pino": {
+    "centro": 0.83,
+    "ancho": 0.32,
+    "alto": 0.13
+   },
+   "director": {
+    "nido_cebar": 5.2,
+    "ronda": {
+     "respecto": "madriguera",
+     "mira": [
+      5,
+      1,
+      5
+     ],
+     "peso_aguila": 0.6,
+     "elevacion": 16,
+     "distancia": 30,
+     "distancia_volver": 22,
+     "prisa": 0.025
+    },
+    "ataque": {
+     "parte": 0.4,
+     "elevacion": 15,
+     "minimo": 9,
+     "prisa": 0.07
+    },
+    "llevar": {
+     "parte": 0.3,
+     "elevacion": 13,
+     "minimo": 9,
+     "llegando": 8
+    },
+    "de_lado": {
+     "lejos": 1.35,
+     "mas": 6,
+     "largo_minimo": 0.5
+    },
+    "prisa": 0.05
+   },
+   "juego": {
+    "campo": 56,
+    "limites": {
+     "distancia": [
+      0.4,
+      60
+     ],
+     "elevacion": [
+      2,
+      80
+     ],
+     "caja": [
+      -19,
+      19
+     ],
+     "alto": [
+      -2,
+      22
+     ]
+    },
+    "sube": 0.3,
+    "conejo": {
+     "elevacion": 18,
+     "elevacion_dentro": 24,
+     "elevacion_agua": 21,
+     "distancia": 2.5,
+     "distancia_dentro": 3.4,
+     "tarda": 0.3
+    },
+    "aguila": {
+     "elevacion": 19,
+     "elevacion_picado": 26,
+     "distancia": 10.5,
+     "distancia_lleva": 9,
+     "distancia_picado": 6,
+     "alto_picado": 3.5,
+     "tarda": 0.35,
+     "tarda_velocidad": 4,
+     "velocidad_minima": 0.8,
+     "movida": 0.01
+    },
+    "tronco": {
+     "alto": 8,
+     "radio": 1.7,
+     "giros": [
+      15,
+      -15,
+      30,
+      -30,
+      50,
+      -50,
+      80,
+      -80,
+      120,
+      -120,
+      180
+     ]
+    }
+   }
+  },
+  "nido": {
+   "ramas": {
+    "semilla": 77,
+    "palos": 420,
+    "radio": [
+     0.2,
+     0.72
+    ],
+    "borde": 0.92,
+    "alto": [
+     -0.34,
+     0.3,
+     0.1
+    ],
+    "hundidos": [
+     5,
+     0.12
+    ],
+    "giro": 1.5,
+    "alza": 0.5,
+    "largo": [
+     0.45,
+     0.75
+    ],
+    "grueso": [
+     0.009,
+     0.016
+    ],
+    "punta": 0.55,
+    "lados": 3,
+    "claros": 3,
+    "sueltos": 60,
+    "sueltos_radio": 0.85,
+    "sueltos_alza": [
+     0.1,
+     0.5
+    ],
+    "sueltos_desorden": 1.6,
+    "sueltos_alto": [
+     -0.12,
+     0.1
+    ],
+    "sueltos_largo": [
+     0.5,
+     0.5
+    ],
+    "sueltos_grueso": [
+     0.008,
+     0.008
+    ],
+    "fondo": {
+     "anillos": 5,
+     "lados": 14,
+     "radio": 0.62,
+     "alto": [
+      -0.2,
+      0.1
+     ],
+     "ladeo": 0.3
+    }
+   },
+   "pollos": {
+    "tallas": [
+     1.0,
+     0.84
+    ],
+    "lado": [
+     0.24,
+     -0.22
+    ],
+    "lejos": [
+     0.12,
+     0.2
+    ],
+    "bajo": 0.13,
+    "rumbo": [
+     1.9,
+     -2.4
+    ],
+    "rumbo_pide": [
+     0.25,
+     -0.3
+    ],
+    "fase": 2.3,
+    "esfera": [
+     16,
+     10
+    ],
+    "cono": 12,
+    "piezas": {
+     "cuerpo": [
+      [
+       0.36,
+       0.3,
+       0.3
+      ],
+      [
+       0,
+       0.13,
+       0
+      ]
+     ],
+     "cola": [
+      [
+       0.2,
+       0.16,
+       0.24
+      ],
+      [
+       -0.13,
+       0.12,
+       0
+      ]
+     ],
+     "ala_raiz": [
+      0.04,
+      0.2,
+      0.12
+     ],
+     "ala": [
+      [
+       0.24,
+       0.07,
+       0.13
+      ],
+      [
+       -0.08,
+       -0.02,
+       0.04
+      ]
+     ],
+     "cuello_raiz": [
+      0.11,
+      0.2,
+      0
+     ],
+     "cuello": [
+      [
+       0.15,
+       0.2,
+       0.15
+      ],
+      [
+       0.01,
+       0.07,
+       0
+      ]
+     ],
+     "cabeza_raiz": [
+      0.02,
+      0.17,
+      0
+     ],
+     "cabeza": [
+      [
+       0.17,
+       0.155,
+       0.155
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "ojo": [
+      [
+       0.028,
+       0.028,
+       0.028
+      ],
+      [
+       0.045,
+       0.02,
+       0.064
+      ]
+     ],
+     "cera": [
+      [
+       0.07,
+       0.06,
+       0.075
+      ],
+      [
+       0.075,
+       -0.005,
+       0
+      ]
+     ],
+     "pico": [
+      [
+       0.055,
+       0.1,
+       0.05
+      ],
+      [
+       0.13,
+       -0.008,
+       0
+      ]
+     ],
+     "pico_giro": -0.25,
+     "bajo_raiz": [
+      0.07,
+      -0.03,
+      0
+     ],
+     "pico_bajo": [
+      [
+       0.045,
+       0.075,
+       0.03
+      ],
+      [
+       0.04,
+       0,
+       0
+      ]
+     ],
+     "boca": [
+      [
+       0.05,
+       0.012,
+       0.036
+      ],
+      [
+       0.03,
+       0.012,
+       0
+      ]
+     ]
+    },
+    "animacion": {
+     "pide": 2.5,
+     "pide_umbral": [
+      0.12,
+      0.7
+     ],
+     "se_vuelve": 0.2,
+     "gira": 2,
+     "aliento": [
+      0.03,
+      2.4
+     ],
+     "bota": [
+      0.03,
+      7
+     ],
+     "cuerpo": [
+      8,
+      14
+     ],
+     "mira": [
+      40,
+      0.45,
+      0.23,
+      0.2,
+      0.7
+     ],
+     "cuello": [
+      -22,
+      30,
+      5,
+      9
+     ],
+     "estira": 0.4,
+     "cabeza": [
+      8,
+      30,
+      6,
+      11
+     ],
+     "abre": [
+      0.55,
+      0.45,
+      6.5
+     ],
+     "bosteza": [
+      0.5,
+      0.96,
+      0.6
+     ],
+     "pico_abre": 34,
+     "alas": [
+      0.15,
+      0.5,
+      0.35,
+      13
+     ]
+    }
+   }
+  }
+ }
+}
