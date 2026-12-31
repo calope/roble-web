@@ -1,5 +1,5 @@
 {
- "yaml_sha1": "4c5cebb812efaa58e382e488b54effaca4306c4d",
+ "yaml_sha1": "a857a506a1e670115a6eaecb41bca8563ef5ba49",
  "escena": {
   "sitio": {
    "arroyo_rejilla": 257,
@@ -8,6 +8,57 @@
     "radio": 0.18,
     "monton": 0.75,
     "hondo": 0.36
+   },
+   "malla_boca": {
+    "semilla": 16,
+    "anillos": 26,
+    "vueltas": 48,
+    "borde": 0.62,
+    "fondo": 0.78,
+    "abre": 0.12,
+    "desigual": {
+     "cuanto": 0.06,
+     "f": [
+      0.5,
+      0.4
+     ]
+    },
+    "baja": {
+     "potencia": 0.8,
+     "atras": 0.75
+    },
+    "labio": [
+     0.03,
+     0.02
+    ],
+    "lomo": {
+     "centro": [
+      0.18,
+      0.12
+     ],
+     "ancho": [
+      0.2,
+      0.25
+     ],
+     "alto": [
+      0.05,
+      0.06
+     ],
+     "por": 1.6
+    },
+    "terrones": {
+     "f": 9,
+     "octavas": 3,
+     "base": 0.6,
+     "mas": 0.4
+    },
+    "pegado": {
+     "alto": 0.025,
+     "hunde": 0.03,
+     "desde": 0.75
+    },
+    "v_borde": 0.3,
+    "v_vueltas": 6
    },
    "pisado_hasta": 1.5,
    "pisado_desde": 0.9,
@@ -3891,6 +3942,16 @@
      "velocidad_minima": 0.8,
      "movida": 0.01
     },
+    "dedo": {
+     "alza": [
+      -14,
+      45
+     ],
+     "espera": 1.2,
+     "tarda_vuelta": 0.9,
+     "tarda_palanca": 1.1,
+     "anda": 0.15
+    },
     "tronco": {
      "alto": 8,
      "radio": 1.7,
@@ -3974,24 +4035,34 @@
    "pollos": {
     "tallas": [
      1.0,
-     0.84
+     0.84,
+     0.76
     ],
     "lado": [
      0.24,
-     -0.22
+     -0.22,
+     0.02
     ],
     "lejos": [
      0.12,
-     0.2
+     0.2,
+     0.4
+    ],
+    "pide_de": [
+     0,
+     1,
+     1
     ],
     "bajo": 0.13,
     "rumbo": [
      1.9,
-     -2.4
+     -2.4,
+     3.0
     ],
     "rumbo_pide": [
      0.25,
-     -0.3
+     -0.3,
+     0.05
     ],
     "fase": 2.3,
     "esfera": [
