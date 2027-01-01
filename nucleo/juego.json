@@ -1,5 +1,5 @@
 {
- "yaml_sha1": "eae24d55b12863f5ae9c2859a85687100e0e719d",
+ "yaml_sha1": "1897090b306f26f1d06fb033a278fff93ac6a547",
  "juego": {
   "clave_avance": "es.clp.roble.avance",
   "campana_conejos": 2,
@@ -315,6 +315,7 @@
    "parte_colonos": "Colonos en la colonia nueva: {0}.",
    "aviso_cavar": "Cavando: quieto, sin vigilar.",
    "aviso_seguidor": "Un compañero se une a ti.",
+   "aviso_asustado": "El águila ha asustado a un compañero: recógelo junto a la madriguera vieja.",
    "aviso_pierdes": "Un compañero se ha perdido: ve más despacio.",
    "avance_presas": "Presas llevadas al nido: {0} de {1}",
    "avance_pollos": "Pollos bien alimentados: {0} % del día",
