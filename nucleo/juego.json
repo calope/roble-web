@@ -1,5 +1,5 @@
 {
- "yaml_sha1": "1897090b306f26f1d06fb033a278fff93ac6a547",
+ "yaml_sha1": "68348cd78f0419dab5d640cbeef77abb83469ef6",
  "juego": {
   "clave_avance": "es.clp.roble.avance",
   "campana_conejos": 2,
@@ -121,7 +121,8 @@
     "texto": "Sal de la madriguera, come hasta saciarte y vuelve a entrar.",
     "tipo": "comer_volver",
     "energia_inicio": 0.4,
-    "aguila": "quieta"
+    "aguila": "ronda",
+    "aguila_en": 30.0
    },
    {
     "id": "vigia",
@@ -272,6 +273,9 @@
    "alarma": "¡Golpe de alarma!",
    "entra": "Estás a salvo en la madriguera.",
    "sale": "Sales de la madriguera.",
+   "ronda_cielo": "El águila ha salido del nido. Arrastra hacia arriba para mirar al cielo.",
+   "ronda": "El águila ha salido del nido.",
+   "sombra": "¡Su sombra pasa por encima! Corre a la madriguera si se lanza.",
    "vuelve_aguila": "El águila se ha ido: la misión vuelve a empezar.",
    "casi": "¡Por poco!",
    "agua": "Cuidado: el agua honda no se cruza.",

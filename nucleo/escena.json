@@ -1,5 +1,6 @@
 {
- "yaml_sha1": "a857a506a1e670115a6eaecb41bca8563ef5ba49",
+ "yaml_sha1": "a0c3bae35ae592a7bf8fd708758ff3648899dfee",
+ "comun_sha1": "18341bf6eebc9c354268f80ec5ecd14a6162bb2f",
  "escena": {
   "sitio": {
    "arroyo_rejilla": 257,
@@ -3457,6 +3458,10 @@
   "aguila_ligera": {
    "celda": 0.009
   },
+  "sombra_aguila": {
+   "cerca": 4.0,
+   "cada": 15.0
+  },
   "sombra_contacto": {
    "lado": 64,
    "fuerza": 0.55,
@@ -3947,6 +3952,7 @@
       -14,
       45
      ],
+     "cielo": 50,
      "espera": 1.2,
      "tarda_vuelta": 0.9,
      "tarda_palanca": 1.1,
@@ -4272,6 +4278,154 @@
      ]
     }
    }
+  },
+  "comun": {
+   "sonido": {
+    "volumen": 0.8,
+    "capas": [
+     "arroyo",
+     "hojas",
+     "pajaros",
+     "brisa"
+    ],
+    "sueltos": [
+     "aguila",
+     "golpe_conejo",
+     "paso",
+     "mordisco",
+     "ala",
+     "entrar",
+     "acierto"
+    ],
+    "bucle": {
+     "margen": 0.15,
+     "dura": 30
+    },
+    "formato": "m4a",
+    "cerca": [
+     4,
+     90
+    ],
+    "general": [
+     0.6,
+     0.4
+    ],
+    "arroyo": {
+     "distancia": 5,
+     "potencia": 0.8,
+     "volumen": 0.8,
+     "sin_eje": 50
+    },
+    "hojas": {
+     "distancia": 9,
+     "volumen": 0.7,
+     "alto": 0.6
+    },
+    "pajaros": [
+     0.3,
+     0.25
+    ],
+    "brisa": [
+     0.3,
+     0.2
+    ],
+    "prisa": 2,
+    "musica": {
+     "sonido": "flauta",
+     "volumen": 0.47,
+     "dura": 32,
+     "sitio": 0.6
+    },
+    "sucesos": {
+     "picado": {
+      "sonido": "aguila",
+      "volumen": 0.5
+     },
+     "alarma": {
+      "sonido": "golpe_conejo",
+      "volumen": 0.6
+     },
+     "j_entra": {
+      "sonido": "entrar",
+      "volumen": 0.45
+     },
+     "j_sale": {
+      "sonido": "entrar",
+      "volumen": 0.35
+     },
+     "j_cumplida": {
+      "sonido": "acierto",
+      "volumen": 0.5
+     },
+     "j_sombra": {
+      "sonido": "golpe_conejo",
+      "volumen": 0.35
+     }
+    },
+    "jugador": {
+     "paso": {
+      "sonido": "paso",
+      "volumen": [
+       0.16,
+       0.24
+      ],
+      "zancada": [
+       0.35,
+       0.7
+      ],
+      "salto": 2,
+      "tono": 0.12
+     },
+     "mordisco": {
+      "sonido": "mordisco",
+      "volumen": 0.25,
+      "cada": 0.75,
+      "tono": 0.08
+     },
+     "ala": {
+      "sonido": "ala",
+      "volumen": 0.4,
+      "cada": 0.5,
+      "tono": 0.06
+     }
+    }
+   },
+   "guia": {
+    "cerca": {
+     "conejo": 2.5,
+     "aguila": 4
+    },
+    "alza": {
+     "madriguera": 0.7,
+     "colonia": 0.7,
+     "nido": 1.2,
+     "aguila": 1.2
+    },
+    "encima": 8,
+    "margen": 10,
+    "a_la_colonia": [
+     "viaje",
+     "cavar"
+    ],
+    "textos": {
+     "madriguera": "Madriguera",
+     "colonia": "Colonia",
+     "nido": "Nido",
+     "aguila": "Águila",
+     "metros": "{0} m"
+    }
+   },
+   "palanca": {
+    "radio": 58,
+    "boton": 27,
+    "margen": 24,
+    "zona": [
+     0.5,
+     0.4
+    ],
+    "corre": 1.35
+   },
+   "palanca_muerta": 0.15
   }
  }
 }
