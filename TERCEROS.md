@@ -39,3 +39,13 @@ Recortados y hechos bucles.
 | arroyo.m4a | 197023 | Yuval | small stream forest |
 | pajaros.m4a | 463903 | BurghRecords | Birds In Spring (Scotland) |
 | aguila.m4a | 675962 | craigsmith | S28-16 Eagle squawks & calls (3 s) |
+
+## Hojas y cortezas de los árboles (ambientCG y Poly Haven), licencia CC0
+
+Recortadas y compuestas.
+
+- Hojas de roble: «LeafSet016», ambientCG, https://ambientcg.com/a/LeafSet016
+- Hojas de encina: «LeafSet022», ambientCG, https://ambientcg.com/a/LeafSet022
+- Corteza de roble y de encina: «Jolcham Oak Bark 01», Poly Haven, https://polyhaven.com/a/jolcham_oak_bark_01
+- Acículas de pino: dibujadas por el mismo guion (propias)
+- Corteza de pino: «Pine Bark», Poly Haven, https://polyhaven.com/a/pine_bark

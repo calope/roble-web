@@ -1,5 +1,5 @@
 {
- "yaml_sha1": "68348cd78f0419dab5d640cbeef77abb83469ef6",
+ "yaml_sha1": "1a13df650e6f7cb79c2ad5af6e3b910e531aa331",
  "juego": {
   "clave_avance": "es.clp.roble.avance",
   "campana_conejos": 2,
@@ -66,6 +66,8 @@
    "vuelta_nido": 2.2,
    "descanso": 12.0,
    "copa_golpe": 2.0,
+   "caida": 9.0,
+   "remonta": 5.0,
    "pollo_tope": 0.97,
    "pollo_hambre_media": 0.5,
    "avisa_vigia": 30.0,

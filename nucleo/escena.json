@@ -1,6 +1,6 @@
 {
- "yaml_sha1": "a0c3bae35ae592a7bf8fd708758ff3648899dfee",
- "comun_sha1": "18341bf6eebc9c354268f80ec5ecd14a6162bb2f",
+ "yaml_sha1": "86227dec876dde5d5c1a2d43bd503bae15c2b101",
+ "comun_sha1": "eba286c18e4b87bc344a3d05cd5151e2ccc878de",
  "escena": {
   "sitio": {
    "arroyo_rejilla": 257,
@@ -360,6 +360,100 @@
     "semilla": 7,
     "doblez": 0
    },
+   "libres": {
+    "lado": 512,
+    "fino": 2,
+    "calidad": 82,
+    "azar": [
+     0.82,
+     0.36
+    ],
+    "sombra": 0.45,
+    "cae": 0.008,
+    "hojas": {
+     "roble": {
+      "juego": "set016",
+      "cuantas": 85,
+      "largo": [
+       0.2,
+       0.09
+      ],
+      "abre": [
+       15,
+       75
+      ],
+      "baila": 50,
+      "radio": 0.48,
+      "rama_desde": 0.2,
+      "contraste": 1.25
+     },
+     "encina": {
+      "juego": "set022",
+      "cuantas": 130,
+      "largo": [
+       0.14,
+       0.06
+      ],
+      "abre": [
+       15,
+       75
+      ],
+      "baila": 60,
+      "radio": 0.48,
+      "rama_desde": 0.2,
+      "contraste": 0.9
+     }
+    },
+    "agujas": {
+     "pino": {
+      "pompones": 13,
+      "t": [
+       0.3,
+       0.97
+      ],
+      "cuantas": 34,
+      "largo": [
+       0.14,
+       0.08
+      ],
+      "grueso": 0.0036,
+      "abre": 105,
+      "aparta": 0.2,
+      "radio": 0.47,
+      "rama_desde": 0.1
+     }
+    },
+    "lado_corteza": 512,
+    "cortezas": {
+     "roble": {
+      "foto": "jolcham_oak_bark_01",
+      "medio": [
+       106,
+       94,
+       77
+      ],
+      "contraste": 0.9
+     },
+     "encina": {
+      "foto": "jolcham_oak_bark_01",
+      "medio": [
+       92,
+       87,
+       79
+      ],
+      "contraste": 0.9
+     },
+     "pino": {
+      "foto": "pine_bark",
+      "medio": [
+       92,
+       57,
+       40
+      ],
+      "contraste": 1.8
+     }
+    }
+   },
    "modelo": {
     "especies": {
      "encina": {
@@ -592,7 +686,7 @@
      "v_minimo": 0.05,
      "v_por_radios": 0.4,
      "v_por_alto": 0.6,
-     "u_metros": 0.25
+     "u_metros": 1
     },
     "hojas": {
      "luz_radio": 0.45,
@@ -3858,6 +3952,16 @@
      180
     ],
     "elevacion_alta": 55,
+    "bajas": [
+     [
+      8,
+      1
+     ],
+     [
+      8,
+      0.5
+     ]
+    ],
     "subir": 4,
     "subir_hasta": 80,
     "intentos": 12
